@@ -1,0 +1,243 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Customer Support Management Dashboard by Lenah Auma">
+    <title>Customer Support Dashboard | Lenah Auma</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <h1>SupportDesk</h1>
+            <p>Customer Support Management</p>
+        </div>
+
+        <nav>
+            <a href="#dashboard">Dashboard</a>
+            <a href="#performance">Performance</a>
+            <a href="#tickets">Tickets</a>
+            <a href="#new-ticket">New Enquiry</a>
+        </nav>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="eyebrow">CUSTOMER SERVICE PORTAL</p>
+                <h2>Welcome to SupportDesk</h2>
+                <p>Manage customer enquiries, track complaints and deliver excellent support.</p>
+            </div>
+            <span class="profile">LA</span>
+        </section>
+
+        <!-- DASHBOARD STATISTICS -->
+        <section id="dashboard" class="stats">
+
+            <div class="stat-card">
+                <p>Total Tickets</p>
+                <h3 id="total-tickets">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <p>Open Tickets</p>
+                <h3 id="open-tickets">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <p>In Progress</p>
+                <h3 id="progress-tickets">0</h3>
+            </div>
+
+            <div class="stat-card">
+                <p>Resolved</p>
+                <h3 id="resolved-tickets">0</h3>
+            </div>
+
+        </section>
+
+        <!-- TICKET PERFORMANCE OVERVIEW -->
+        <section id="performance" class="performance-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Ticket Performance Overview</h2>
+                    <p>Monitor the progress of customer enquiries.</p>
+                </div>
+            </div>
+
+            <div class="performance-grid">
+
+                <div class="performance-card">
+                    <div class="performance-heading">
+                        <span>Open Tickets</span>
+                        <strong id="performance-open-count">0</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill open-progress" id="progress-open"></div>
+                    </div>
+
+                    <p>Tickets awaiting attention</p>
+                </div>
+
+                <div class="performance-card">
+                    <div class="performance-heading">
+                        <span>In Progress</span>
+                        <strong id="performance-progress-count">0</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill working-progress" id="progress-working"></div>
+                    </div>
+
+                    <p>Tickets currently being handled</p>
+                </div>
+
+                <div class="performance-card">
+                    <div class="performance-heading">
+                        <span>Resolved Tickets</span>
+                        <strong id="performance-resolved-count">0</strong>
+                    </div>
+
+                    <div class="progress-track">
+                        <div class="progress-fill resolved-progress" id="progress-resolved"></div>
+                    </div>
+
+                    <p>Successfully completed enquiries</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- CREATE CUSTOMER TICKET -->
+        <section id="new-ticket" class="form-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Create Customer Ticket</h2>
+                    <p>Record a new customer enquiry or complaint.</p>
+                </div>
+            </div>
+
+            <form id="ticket-form">
+
+                <div class="form-grid">
+
+                    <div class="form-group">
+                        <label for="customer-name">Customer Name</label>
+                        <input type="text" id="customer-name" placeholder="Enter customer name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="customer-email">Customer Email</label>
+                        <input type="email" id="customer-email" placeholder="Enter email address" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ticket-subject">Enquiry Subject</label>
+                        <input type="text" id="ticket-subject" placeholder="What is the enquiry about?" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ticket-category">Category</label>
+                        <select id="ticket-category" required>
+                            <option value="">Select category</option>
+                            <option>General Enquiry</option>
+                            <option>Complaint</option>
+                            <option>Booking Support</option>
+                            <option>Technical Support</option>
+                            <option>Billing</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="ticket-priority">Priority</label>
+                        <select id="ticket-priority" required>
+                            <option value="">Select priority</option>
+                            <option>Low</option>
+                            <option>Medium</option>
+                            <option>High</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="ticket-message">Customer Message</label>
+                        <textarea id="ticket-message" rows="4" placeholder="Describe the customer's issue..." required></textarea>
+                    </div>
+
+                </div>
+
+                <button type="submit" class="primary-btn">Create Ticket</button>
+
+            </form>
+
+        </section>
+
+        <!-- CUSTOMER TICKETS -->
+        <section id="tickets" class="tickets-section">
+
+            <div class="section-heading">
+                <div>
+                    <h2>Customer Tickets</h2>
+                    <p>View and manage customer enquiries.</p>
+                </div>
+            </div>
+
+            <div class="ticket-controls">
+
+                <input type="search" id="search-ticket" placeholder="Search customer or subject...">
+
+                <select id="filter-status">
+                    <option value="All">All Statuses</option>
+                    <option value="Open">Open</option>
+                    <option value="In Progress">In Progress</option>
+                    <option value="Resolved">Resolved</option>
+                </select>
+
+            </div>
+
+            <div class="table-wrapper">
+
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ticket ID</th>
+                            <th>Customer</th>
+                            <th>Subject</th>
+                            <th>Priority</th>
+                            <th>Status</th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="ticket-list">
+                        <tr>
+                            <td colspan="6" class="empty-state">
+                                No tickets available yet. Create your first ticket above.
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>SupportDesk Demo Project | Designed by Lenah Auma</p>
+        <p>Customer Support Management Dashboard</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
