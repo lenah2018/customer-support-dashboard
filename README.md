@@ -46,3 +46,4 @@ Thank you for visiting my project!
 Explore the live customer support dashboard:
 
 [Open SupportDesk Dashboard](https://lenah2018.github.io/customer-support-dashboard/)
+![SupportDesk Dashboard Preview](supportdesk-preview.png)
