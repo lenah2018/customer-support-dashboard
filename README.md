@@ -39,3 +39,10 @@ Email: lenahauma95@gmail.com
 GitHub: [lenah2018](https://github.com/lenah2018)
 
 Thank you for visiting my project!
+
+
+## Dashboard Preview
+
+Explore the live customer support dashboard:
+
+[Open SupportDesk Dashboard](https://lenah2018.github.io/customer-support-dashboard/)
